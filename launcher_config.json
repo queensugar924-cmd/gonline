@@ -1,0 +1,48 @@
+{
+  "project_name": "GTA ONLINE",
+  "logo_url": "https://6942f009858f5.xvest5.ru/brilliant-cdn/logo.png",
+  "background_url": "",
+
+  "urls": {
+    "cdn": "https://6942f009858f5.xvest5.ru/brilliant-cdn/",
+    "donate": "https://t.me/gtaonline_cr",
+    "forum": "https://t.me/gtaonline_cr",
+    "support": "https://t.me/gtaonline_cr",
+    "telegram": "https://t.me/gtaonline_cr",
+    "vk": "https://t.me/gtaonline_cr",
+    "discord": "https://t.me/gtaonline_cr",
+    "privacy": "https://t.me/gtaonline_cr"
+  },
+
+  "servers": [
+    {
+      "name": "GTA ONLINE",
+      "ip": "80.242.59.112",
+      "port": 1637,
+      "x2": false,
+      "online": 690,
+      "maxonline": 1000
+    }
+  ],
+
+  "news": [
+    {
+      "title": "Добро пожаловать!",
+      "image": "https://i.postimg.cc/28dG9Fwx/photo-2026-07-04-22-46-47.jpg",
+      "text": "Добро пожаловать на GTA ONLINE!",
+      "date": "2026-06-05"
+    }
+  ],
+
+  "cache": {
+    "enabled": true,
+    "api_url": "https://6942f009858f5.xvest5.ru/brilliant-cdn/api.json",
+    "files_url": "https://6942f009858f5.xvest5.ru/brilliant-cdn/files"
+  },
+
+  "version": {
+    "code": 612622272,
+    "name": "1.0.0",
+    "apk_url": ""
+  }
+}
